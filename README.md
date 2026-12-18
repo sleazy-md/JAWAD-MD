@@ -5,7 +5,7 @@ SLEAZY-MD
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=24&duration=4000&pause=1000&color=FF0000&center=true&vCenter=true&width=500&lines=ULTIMATE+WHATSAPP+BOT;MULTI-DEVICE+SUPPORT;POWERED+BY+BAILEYS;FAST++SECURE++RELIABLE" alt="Typing SVG"/>
+  <img src="https://SLEAZY-typing-svg.demolab.com?font=Orbitron&weight=600&size=24&duration=4000&pause=1000&color=FF0000&center=true&vCenter=true&width=500&lines=ULTIMATE+WHATSAPP+BOT;MULTI-DEVICE+SUPPORT;POWERED+BY+BAILEYS;FAST++SECURE++RELIABLE" alt="Typing SVG"/>
 </p>
 
 ---
@@ -16,11 +16,11 @@ SLEAZY-MD
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=JawadYT36&label=Profile+Views&color=ff00ff&style=flat-square" />
-<img src="https://img.shields.io/github/stars/JawadYT36/JAWAD-MD?color=ff00ff&style=flat-square" />
-<img src="https://img.shields.io/github/forks/JawadYT36/JAWAD-MD?color=ff00ff&style=flat-square" />
-<img src="https://img.shields.io/github/repo-size/JawadYT36/JAWAD-MD?color=ff00ff&style=flat-square" />
-<img src="https://img.shields.io/github/last-commit/JawadYT36/JAWAD-MD?color=ff00ff&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=SLEAZYYT36&label=Profile+Views&color=ff00ff&style=flat-square" />
+<img src="https://img.shields.io/github/stars/SLEAZYYT36/SLEAZY-MD?color=ff00ff&style=flat-square" />
+<img src="https://img.shields.io/github/forks/SLEAZYYT36/SLEAZY-MD?color=ff00ff&style=flat-square" />
+<img src="https://img.shields.io/github/repo-size/SLEAZYT36S/SLEAZY-MD?color=ff00ff&style=flat-square" />
+<img src="https://img.shields.io/github/last-commit/SLEAZYYT36/SLEAZY-MD?color=ff00ff&style=flat-square" />
 
 </div>
 
@@ -36,13 +36,6 @@ SLEAZY-MD
 
 <p align="center">
   <a href="https://jawadtech-vps.onrender.com" target="_blank">
-    <img 
-      src="https://img.shields.io/badge/🚀 Deploy_from_Free_VPS-ffI0XOI?style=for-the-badge&logo=github&logoColor=white" 
-      alt="Deploy Button"
-      width="280"
-    >
-  </a>
-</p>
 
 ---
 
